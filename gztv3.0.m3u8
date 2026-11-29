@@ -43,8 +43,6 @@ http://cdnrrs.gz.chinamobile.com/PLTV/88888888/224/3221225749/1/index.m3u8?fmt=t
 http://cdnrrs.gz.chinamobile.com/PLTV/88888888/224/3221226027/1/index.m3u8?fmt=ts2hls
 #EXTINF:-1 tvg-id="卫生健康" tvg-name="CCTV 卫生健康" tvg-logo="https://raw.githubusercontent.com/akiralereal/iptv/main/logo-pack/CCTV%E5%8D%AB%E7%94%9F%E5%81%A5%E5%BA%B7.png" group-title="央视",CCTV 卫生健康 (高清)
 http://cdnrrs.gz.chinamobile.com/PLTV/88888888/224/3221226322/1/index.m3u8?fmt=ts2hls
-#EXTINF:-1 tvg-id="央视六频道时移" tvg-name="央视六频道时移" group-title="央视",央视六频道时移 (高清)
-http://cdnrrs.gz.chinamobile.com/PLTV/88888888/224/3221226136/1/index.m3u8?fmt=ts2hls
 #EXTINF:-1 tvg-id="1649" tvg-name="CCTV 世界地理" tvg-logo="https://raw.githubusercontent.com/akiralereal/iptv/main/logo-pack/CCTV%E4%B8%96%E7%95%8C%E5%9C%B0%E7%90%86.png" group-title="央视",CCTV 世界地理 (高清)
 http://cdnrrs.gz.chinamobile.com/PLTV/88888888/224/3221225733/1/index.m3u8?fmt=ts2hls
 #EXTINF:-1 tvg-id="中学生" tvg-name="CCTV 中学生" tvg-logo="https://raw.githubusercontent.com/CCSH/IPTV/main/logo/CCTV-%E4%B8%AD%E5%AD%A6%E7%94%9F.png" group-title="央视",CCTV 中学生
@@ -177,8 +175,6 @@ http://cdnrrs.gz.chinamobile.com/PLTV/88888888/224/3221225672/1/index.m3u8?fmt=t
 http://cdnrrs.gz.chinamobile.com/PLTV/88888888/224/3221225741/1/index.m3u8?fmt=ts2hls
 #EXTINF:-1 tvg-id="贵州广播电视台移动电视" tvg-name="贵州广播电视台移动电视" tvg-logo="https://raw.githubusercontent.com/taksssss/tv/main/icon/%E8%B4%B5%E5%B7%9E%E7%A7%BB%E5%8A%A8%E7%94%B5%E8%A7%86.png" group-title="贵州本地频道",贵州广播电视台移动电视
 http://cdnrrs.gz.chinamobile.com/PLTV/88888888/224/3221225774/1/index.m3u8?fmt=ts2hls
-#EXTINF:-1 tvg-id="贵州六频道时移" tvg-name="贵州六频道时移" group-title="贵州本地频道",贵州六频道时移 (高清)
-http://cdnrrs.gz.chinamobile.com/PLTV/88888888/224/3221226159/1/index.m3u8?fmt=ts2hls
 #EXTINF:-1 tvg-id="贵阳1" tvg-name="贵阳1" tvg-logo="https://raw.githubusercontent.com/CCSH/IPTV/main/logo/%E8%B4%B5%E9%98%B31.png" group-title="贵州本地频道",贵阳1 (高清)
 http://cdnrrs.gz.chinamobile.com/PLTV/88888888/224/3221225743/1/index.m3u8?fmt=ts2hls
 #EXTINF:-1 tvg-id="黔西新闻" tvg-name="黔西新闻" tvg-logo="https://raw.githubusercontent.com/CCSH/IPTV/main/logo/%E9%BB%94%E8%A5%BF.png" group-title="贵州本地频道",黔西新闻 (4M)
@@ -209,6 +205,12 @@ http://cdnzxrrs.gz.chinamobile.com:6060/PLTV/88888888/224/3221226294/405856693_m
 http://cdnrrs.gz.chinamobile.com/PLTV/88888888/224/3221226299/1/index.m3u8?fmt=ts2hls
 #EXTINF:-1 tvg-id="重庆汽摩" tvg-name="重庆汽摩" tvg-logo="https://raw.githubusercontent.com/taksssss/tv/main/icon/%E9%87%8D%E5%BA%86%E6%B1%BD%E6%91%A9.png" group-title="贵州本地频道",重庆汽摩 (高清)
 http://cdnrrs.gz.chinamobile.com/PLTV/88888888/224/3221225736/1/index.m3u8?fmt=ts2hls
+#EXTINF:-1 tvg-id="人文贵州" tvg-name="人文贵州" group-title="贵州本地频道",人文贵州 (线路 1)
+http://cdnrrs.gz.chinamobile.com/PLTV/88888888/224/3221226136/1/index.m3u8?fmt=ts2hls
+#EXTINF:-1 tvg-id="人文贵州" tvg-name="人文贵州" group-title="贵州本地频道",人文贵州 (线路 2)
+http://cdnrrs.gz.chinamobile.com/PLTV/88888888/224/3221226159/1/index.m3u8?fmt=ts2hls
+#EXTINF:-1 tvg-id="人文贵州" tvg-name="人文贵州" group-title="贵州本地频道",人文贵州 (线路 3)
+http://cdnrrs.gz.chinamobile.com/PLTV/88888888/224/3221226116/1/index.m3u8?fmt=ts2hls
 
 #EXTGROUP:教育文化
 #EXTINF:-1 tvg-id="73" tvg-name="中国教育电视台1" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/CETV1.png" group-title="教育文化",中国教育电视台1 (高清)
@@ -237,8 +239,6 @@ http://cdnrrs.gz.chinamobile.com/PLTV/88888888/224/3221225732/1/index.m3u8?fmt=t
 http://cdnrrs.gz.chinamobile.com/PLTV/88888888/224/3221225763/1/index.m3u8?fmt=ts2hls
 #EXTINF:-1 tvg-id="1434" tvg-name="嘉佳卡通" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/%E5%98%89%E4%BD%B3%E5%8D%A1%E9%80%9A.png" group-title="少儿动漫",嘉佳卡通 (高清)
 http://cdnrrs.gz.chinamobile.com/PLTV/88888888/224/3221225690/1/index.m3u8?fmt=ts2hls
-#EXTINF:-1 tvg-id="少儿六频道时移" tvg-name="少儿六频道时移" group-title="少儿动漫",少儿六频道时移 (高清)
-http://cdnrrs.gz.chinamobile.com/PLTV/88888888/224/3221226116/1/index.m3u8?fmt=ts2hls
 
 #EXTGROUP:体育赛事
 #EXTINF:-1 tvg-id="CCTV5+独立线路" tvg-name="CCTV-5+ 体育赛事 (独立线路)" tvg-logo="https://raw.githubusercontent.com/CCSH/IPTV/main/logo/CCTV5-PLUS.png" group-title="体育赛事",CCTV-5+ 体育赛事 (独立线路)
