@@ -45,6 +45,8 @@ http://cdnrrs.gz.chinamobile.com/PLTV/88888888/224/3221226027/1/index.m3u8?fmt=t
 http://cdnrrs.gz.chinamobile.com/PLTV/88888888/224/3221226322/1/index.m3u8?fmt=ts2hls
 #EXTINF:-1 tvg-id="1649" tvg-name="CCTV 世界地理" tvg-logo="https://raw.githubusercontent.com/akiralereal/iptv/main/logo-pack/CCTV%E4%B8%96%E7%95%8C%E5%9C%B0%E7%90%86.png" group-title="央视",CCTV 世界地理 (高清)
 http://cdnrrs.gz.chinamobile.com/PLTV/88888888/224/3221226071/1/index.m3u8?fmt=ts2hls
+#EXTINF:-1 tvg-id="中学生" tvg-name="CCTV 中学生" tvg-logo="https://raw.githubusercontent.com/CCSH/IPTV/main/logo/CCTV-%E4%B8%AD%E5%AD%A6%E7%94%9F.png" group-title="央视",CCTV 中学生
+http://cdnrrs.gz.chinamobile.com/PLTV/88888888/224/3221225663/1/index.m3u8?fmt=ts2hls
 #EXTINF:-1 tvg-id="1652" tvg-name="CCTV 兵器科技" tvg-logo="https://raw.githubusercontent.com/akiralereal/iptv/main/logo-pack/CCTV%E5%85%B5%E5%99%A8%E7%A7%91%E6%8A%80.png" group-title="央视",CCTV 兵器科技 (高清)
 http://cdnrrs.gz.chinamobile.com/PLTV/88888888/224/3221226111/1/index.m3u8?fmt=ts2hls
 #EXTINF:-1 tvg-id="1673" tvg-name="CCTV 央视台球" tvg-logo="https://raw.githubusercontent.com/akiralereal/iptv/main/logo-pack/CCTV%E5%A4%AE%E8%A7%86%E5%8F%B0%E7%90%83.png" group-title="央视",CCTV 央视台球 (高清)
@@ -59,6 +61,8 @@ http://cdnrrs.gz.chinamobile.com/PLTV/88888888/224/3221226153/1/index.m3u8?fmt=t
 http://cdnrrs.gz.chinamobile.com/PLTV/88888888/224/3221226083/1/index.m3u8?fmt=ts2hls
 #EXTINF:-1 tvg-id="1657" tvg-name="CCTV 高尔夫网球" tvg-logo="https://raw.githubusercontent.com/akiralereal/iptv/main/logo-pack/CCTV%E9%AB%98%E5%B0%94%E5%A4%AB%C2%B7%E7%BD%91%E7%90%83.png" group-title="央视",CCTV 高尔夫网球 (高清)
 http://cdnrrs.gz.chinamobile.com/PLTV/88888888/224/3221226114/1/index.m3u8?fmt=ts2hls
+#EXTINF:-1 tvg-id="1683" tvg-name="CCTV 老故事" tvg-logo="https://raw.githubusercontent.com/CCSH/IPTV/main/logo/CCTV-%E8%80%81%E6%95%85%E4%BA%8B.png" group-title="央视",CCTV 老故事
+http://cdnrrs.gz.chinamobile.com/PLTV/88888888/224/3221225677/1/index.m3u8?fmt=ts2hls
 #EXTINF:-1 tvg-id="1653" tvg-name="CCTV 女性时尚" tvg-logo="https://raw.githubusercontent.com/akiralereal/iptv/main/logo-pack/CCTV%E5%A5%B3%E6%80%A7%E6%97%B6%E5%B0%9A.png" group-title="央视",CCTV 女性时尚 (高清)
 http://cdnrrs.gz.chinamobile.com/PLTV/88888888/224/3221226104/1/index.m3u8?fmt=ts2hls
 #EXTINF:-1 tvg-id="1647" tvg-name="CCTV 第一剧场" tvg-logo="https://raw.githubusercontent.com/taksssss/tv/main/icon/CCTV%E7%AC%AC%E4%B8%80%E5%89%A7%E5%9C%BA.png" group-title="央视",CCTV 第一剧场 (高清)
@@ -67,6 +71,8 @@ http://cdnrrs.gz.chinamobile.com/PLTV/88888888/224/3221226124/1/index.m3u8?fmt=t
 http://cdnrrs.gz.chinamobile.com/PLTV/88888888/224/3221226107/1/index.m3u8?fmt=ts2hls
 #EXTINF:-1 tvg-id="1651" tvg-name="CCTV 怀旧剧场" tvg-logo="https://raw.githubusercontent.com/akiralereal/iptv/main/logo-pack/CCTV%E6%80%80%E6%97%A7%E5%89%A7%E5%9C%BA.png" group-title="央视",CCTV 怀旧剧场 (高清)
 http://cdnrrs.gz.chinamobile.com/PLTV/88888888/224/3221226097/1/index.m3u8?fmt=ts2hls
+#EXTINF:-1 tvg-id="1677" tvg-name="CCTV 发现之旅" tvg-logo="https://raw.githubusercontent.com/CCSH/IPTV/main/logo/CCTV%E5%8F%91%E7%8E%B0%E4%B9%8B%E6%97%85.png" group-title="央视",CCTV 发现之旅
+http://cdnrrs.gz.chinamobile.com/PLTV/88888888/224/3221226162/1/index.m3u8?fmt=ts2hls
 
 #EXTGROUP:CGTN国际频道
 #EXTINF:-1 tvg-id="20" tvg-name="CGTN 英语" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/CGTN.png" group-title="CGTN国际频道",CGTN 英语 (高清)
@@ -129,20 +135,30 @@ http://cdnrrs.gz.chinamobile.com/PLTV/88888888/224/3221226298/1/index.m3u8?fmt=t
 http://cdnrrs.gz.chinamobile.com/PLTV/88888888/224/3221225739/1/index.m3u8?fmt=ts2hls
 #EXTINF:-1 tvg-id="40" tvg-name="重庆卫视" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/%E9%87%8D%E5%BA%86%E5%8D%AB%E8%A7%86.png" group-title="区域卫视",重庆卫视 (高清)
 http://cdnrrs.gz.chinamobile.com/PLTV/88888888/224/3221225686/1/index.m3u8?fmt=ts2hls
+#EXTINF:-1 tvg-id="43" tvg-name="广西卫视" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/%E5%B9%BF%E8%A5%BF%E5%8D%AB%E8%A7%86.png" group-title="区域卫视",广西卫视
+http://cdnrrs.gz.chinamobile.com/PLTV/88888888/224/3221225711/1/index.m3u8?fmt=ts2hls
 #EXTINF:-1 tvg-id="52" tvg-name="内蒙古卫视" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/%E5%86%85%E8%92%99%E5%8F%A4%E5%8D%AB%E8%A7%86.png" group-title="区域卫视",内蒙古卫视 (高清)
 http://cdnrrs.gz.chinamobile.com/PLTV/88888888/224/3221225718/1/index.m3u8?fmt=ts2hls
 #EXTINF:-1 tvg-id="53" tvg-name="宁夏卫视" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/%E5%AE%81%E5%A4%8F%E5%8D%AB%E8%A7%86.png" group-title="区域卫视",宁夏卫视 (高清)
 http://cdnrrs.gz.chinamobile.com/PLTV/88888888/224/3221226371/1/index.m3u8?fmt=ts2hls
+#EXTINF:-1 tvg-id="54" tvg-name="山西卫视" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/%E5%B1%B1%E8%A5%BF%E5%8D%AB%E8%A7%86.png" group-title="区域卫视",山西卫视
+http://cdnrrs.gz.chinamobile.com/PLTV/88888888/224/3221225730/1/index.m3u8?fmt=ts2hls
 #EXTINF:-1 tvg-id="55" tvg-name="陕西卫视" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/%E9%99%95%E8%A5%BF%E5%8D%AB%E8%A7%86.png" group-title="区域卫视",陕西卫视 (高清)
 http://cdnrrs.gz.chinamobile.com/PLTV/88888888/224/3221225688/1/index.m3u8?fmt=ts2hls
 #EXTINF:-1 tvg-id="57" tvg-name="新疆卫视" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/%E6%96%B0%E7%96%86%E5%8D%AB%E8%A7%86.png" group-title="区域卫视",新疆卫视 (高清)
 http://cdnrrs.gz.chinamobile.com/PLTV/88888888/224/3221225759/1/index.m3u8?fmt=ts2hls
 #EXTINF:-1 tvg-id="71" tvg-name="西藏卫视" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/%E8%A5%BF%E8%97%8F%E5%8D%AB%E8%A7%86.png" group-title="区域卫视",西藏卫视 (高清)
 http://cdnrrs.gz.chinamobile.com/PLTV/88888888/224/3221225668/1/index.m3u8?fmt=ts2hls
+#EXTINF:-1 tvg-id="68" tvg-name="厦门卫视" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/%E5%8E%A6%E9%97%A8%E5%8D%AB%E8%A7%86.png" group-title="区域卫视",厦门卫视
+http://cdnrrs.gz.chinamobile.com/PLTV/88888888/224/3221225761/1/index.m3u8?fmt=ts2hls
+#EXTINF:-1 tvg-id="63" tvg-name="延边卫视" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/%E5%BB%B6%E8%BE%B9%E5%8D%AB%E8%A7%86.png" group-title="区域卫视",延边卫视
+http://cdnrrs.gz.chinamobile.com/PLTV/88888888/224/3221225721/1/index.m3u8?fmt=ts2hls
 #EXTINF:-1 tvg-id="58" tvg-name="云南卫视" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/%E4%BA%91%E5%8D%97%E5%8D%AB%E8%A7%86.png" group-title="区域卫视",云南卫视 (高清)
 http://cdnrrs.gz.chinamobile.com/PLTV/88888888/224/3221225687/1/index.m3u8?fmt=ts2hls
 #EXTINF:-1 tvg-id="61" tvg-name="兵团卫视" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/%E5%85%B5%E5%9B%A2%E5%8D%AB%E8%A7%86.png" group-title="区域卫视",兵团卫视 (高清)
 http://cdnrrs.gz.chinamobile.com/PLTV/88888888/224/3221225722/1/index.m3u8?fmt=ts2hls
+#EXTINF:-1 tvg-id="72" tvg-name="三沙卫视" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/%E4%B8%89%E6%B2%99%E5%8D%AB%E8%A7%86.png" group-title="区域卫视",三沙卫视
+http://cdnrrs.gz.chinamobile.com/PLTV/88888888/224/3221226324/1/index.m3u8?fmt=ts2hls
 
 #EXTGROUP:贵州本地频道
 #EXTINF:-1 tvg-id="44" tvg-name="贵州卫视" tvg-logo="https://raw.githubusercontent.com/taksssss/tv/main/icon/%E8%B4%B5%E5%B7%9E%E5%8D%AB%E8%A7%86.png" group-title="贵州本地频道",贵州卫视 (高清)
@@ -161,6 +177,8 @@ http://cdnrrs.gz.chinamobile.com/PLTV/88888888/224/3221225662/1/index.m3u8?fmt=t
 http://cdnrrs.gz.chinamobile.com/PLTV/88888888/224/3221225672/1/index.m3u8?fmt=ts2hls
 #EXTINF:-1 tvg-id="贵州7" tvg-name="贵州7" tvg-logo="https://raw.githubusercontent.com/taksssss/tv/main/icon/%E8%B4%B5%E5%B7%9E7.png" group-title="贵州本地频道",贵州7 (高清)
 http://cdnrrs.gz.chinamobile.com/PLTV/88888888/224/3221226274/1/index.m3u8?fmt=ts2hls
+#EXTINF:-1 tvg-id="贵州广播电视台移动电视" tvg-name="贵州广播电视台移动电视" tvg-logo="https://raw.githubusercontent.com/taksssss/tv/main/icon/%E8%B4%B5%E5%B7%9E%E7%A7%BB%E5%8A%A8%E7%94%B5%E8%A7%86.png" group-title="贵州本地频道",贵州广播电视台移动电视
+http://cdnrrs.gz.chinamobile.com/PLTV/88888888/224/3221225774/1/index.m3u8?fmt=ts2hls
 #EXTINF:-1 tvg-id="贵阳1" tvg-name="贵阳1" tvg-logo="https://raw.githubusercontent.com/CCSH/IPTV/main/logo/%E8%B4%B5%E9%98%B31.png" group-title="贵州本地频道",贵阳1 (高清)
 http://cdnrrs.gz.chinamobile.com/PLTV/88888888/224/3221225743/1/index.m3u8?fmt=ts2hls
 #EXTINF:-1 tvg-id="黔西新闻" tvg-name="黔西新闻" tvg-logo="https://raw.githubusercontent.com/CCSH/IPTV/main/logo/%E9%BB%94%E8%A5%BF.png" group-title="贵州本地频道",黔西新闻 (4M)
@@ -189,18 +207,28 @@ http://cdnrrs.gz.chinamobile.com/PLTV/88888888/224/3221225775/1/index.m3u8?fmt=t
 http://cdnzxrrs.gz.chinamobile.com:6060/PLTV/88888888/224/3221226294/405856693_mdn_1.smil/index.m3u8?fmt=ts2hls&rrsip=cdnzxrrs.gz.chinamobile.com:6060&zoneoffset=480&servicetype=1&icpid=115&limitflux=-1&limitdur=-1&tenantId=8601&GuardEncType=2
 #EXTINF:-1 tvg-id="思南综合" tvg-name="思南综合" tvg-logo="https://raw.githubusercontent.com/taksssss/tv/main/icon/%E6%80%9D%E5%8D%97%E7%BB%BC%E5%90%88.png" group-title="贵州本地频道",思南综合 (4M)
 http://cdnrrs.gz.chinamobile.com/PLTV/88888888/224/3221226299/1/index.m3u8?fmt=ts2hls
+#EXTINF:-1 tvg-id="重庆汽摩" tvg-name="重庆汽摩" tvg-logo="https://raw.githubusercontent.com/taksssss/tv/main/icon/%E9%87%8D%E5%BA%86%E6%B1%BD%E6%91%A9.png" group-title="贵州本地频道",重庆汽摩
+http://cdnrrs.gz.chinamobile.com/PLTV/88888888/224/3221225736/1/index.m3u8?fmt=ts2hls
 #EXTINF:-1 tvg-id="健康贵州" tvg-name="健康贵州" group-title="贵州本地频道",健康贵州 (高清)
 http://cdnrrs.gz.chinamobile.com/PLTV/88888888/224/3221226142/1/index.m3u8?fmt=ts2hls
+#EXTINF:-1 tvg-id="桐梓融媒" tvg-name="桐梓融媒" group-title="贵州本地频道",桐梓融媒
+http://cdnrrs.gz.chinamobile.com/PLTV/88888888/224/3221226095/1/index.m3u8?fmt=ts2hls
 
 #EXTGROUP:教育文化
 #EXTINF:-1 tvg-id="73" tvg-name="中国教育电视台1" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/CETV1.png" group-title="教育文化",中国教育电视台1 (高清)
 http://cdnrrs.gz.chinamobile.com/PLTV/88888888/224/3221225723/1/index.m3u8?fmt=ts2hls
+#EXTINF:-1 tvg-id="74" tvg-name="中国教育电视台2" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/CETV2.png" group-title="教育文化",中国教育电视台2
+http://cdnzxrrs.gz.chinamobile.com:6060/PLTV/88888888/224/3221226332/461226371.smil/index.m3u8?fmt=ts2hls&rrsip=cdnzxrrs.gz.chinamobile.com:6060&zoneoffset=480&servicetype=1&icpid=115&limitflux=-1&limitdur=-1&tenantId=8601&GuardEncType=2
 #EXTINF:-1 tvg-id="1860" tvg-name="中国教育电视台4" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/CETV4.png" group-title="教育文化",中国教育电视台4 (高清)
 http://cdnrrs.gz.chinamobile.com/PLTV/88888888/224/3221226338/1/index.m3u8?fmt=ts2hls
 #EXTINF:-1 tvg-id="1670" tvg-name="早期教育" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/%E6%97%A9%E6%9C%9F%E6%95%99%E8%82%B2.png" group-title="教育文化",早期教育 (高清)
 http://cdnrrs.gz.chinamobile.com/PLTV/88888888/224/3221226304/1/index.m3u8?fmt=ts2hls
 #EXTINF:-1 tvg-id="山东教育卫视" tvg-name="山东教育卫视" tvg-logo="https://raw.githubusercontent.com/taksssss/tv/main/icon/%E5%B1%B1%E4%B8%9C%E6%95%99%E8%82%B2%E5%8D%AB%E8%A7%86.png" group-title="教育文化",山东教育卫视 (高清)
 http://cdnrrs.gz.chinamobile.com/PLTV/88888888/224/3221225764/1/index.m3u8?fmt=ts2hls
+#EXTINF:-1 tvg-id="国学频道" tvg-name="国学频道" tvg-logo="https://raw.githubusercontent.com/akiralereal/iptv/main/logo-pack/%E5%9B%BD%E5%AD%A6%E9%A2%91%E9%81%93.png" group-title="教育文化",国学频道
+http://cdnrrs.gz.chinamobile.com/PLTV/88888888/224/3221225692/1/index.m3u8?fmt=ts2hls
+#EXTINF:-1 tvg-id="1685" tvg-name="书画频道" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/%E4%B9%A6%E7%94%BB.png" group-title="教育文化",书画频道
+http://cdnrrs.gz.chinamobile.com/PLTV/88888888/224/3221225680/1/index.m3u8?fmt=ts2hls
 
 #EXTGROUP:少儿动漫
 #EXTINF:-1 tvg-id="69" tvg-name="金鹰卡通" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/%E9%87%91%E9%B9%B0%E5%8D%A1%E9%80%9A.png" group-title="少儿动漫",金鹰卡通 (主源)
@@ -209,6 +237,10 @@ http://cdnrrs.gz.chinamobile.com/PLTV/88888888/224/3221225731/1/index.m3u8?fmt=t
 http://cdnrrs.gz.chinamobile.com/PLTV/88888888/224/3221226296/1/index.m3u8?fmt=ts2hls
 #EXTINF:-1 tvg-id="北京KAKU少儿" tvg-name="北京 KAKU 少儿" tvg-logo="https://raw.githubusercontent.com/taksssss/tv/main/icon/%E5%8C%97%E4%BA%ACKAKU%E5%B0%91%E5%84%BF.png" group-title="少儿动漫",北京 KAKU 少儿 (高清)
 http://cdnrrs.gz.chinamobile.com/PLTV/88888888/224/3221225732/1/index.m3u8?fmt=ts2hls
+#EXTINF:-1 tvg-id="348" tvg-name="优漫卡通" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/%E4%BC%98%E6%BC%AB%E5%8D%A1%E9%80%9A.png" group-title="少儿动漫",优漫卡通
+http://cdnrrs.gz.chinamobile.com/PLTV/88888888/224/3221225763/1/index.m3u8?fmt=ts2hls
+#EXTINF:-1 tvg-id="1434" tvg-name="嘉佳卡通" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/%E5%98%89%E4%BD%B3%E5%8D%A1%E9%80%9A.png" group-title="少儿动漫",嘉佳卡通
+http://cdnrrs.gz.chinamobile.com/PLTV/88888888/224/3221225690/1/index.m3u8?fmt=ts2hls
 
 #EXTGROUP:体育赛事
 #EXTINF:-1 tvg-id="6" tvg-name="CCTV-5+ 体育赛事" tvg-logo="https://raw.githubusercontent.com/CCSH/IPTV/main/logo/CCTV5-PLUS.png" group-title="体育赛事",CCTV-5+ 体育赛事 (备用)
@@ -219,16 +251,22 @@ http://cdnrrs.gz.chinamobile.com/PLTV/88888888/224/3221226341/1/index.m3u8?fmt=t
 #EXTGROUP:纪实探索
 #EXTINF:-1 tvg-id="1324" tvg-name="金鹰纪实" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/%E9%87%91%E9%B9%B0%E7%BA%AA%E5%AE%9E.png" group-title="纪实探索",金鹰纪实 (高清)
 http://cdnrrs.gz.chinamobile.com/PLTV/88888888/224/3221225671/1/index.m3u8?fmt=ts2hls
+#EXTINF:-1 tvg-id="1678" tvg-name="环球奇观" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/%E7%8E%AF%E7%90%83%E5%A5%87%E8%A7%82.png" group-title="纪实探索",环球奇观
+http://cdnrrs.gz.chinamobile.com/PLTV/88888888/224/3221225681/1/index.m3u8?fmt=ts2hls
 #EXTINF:-1 tvg-id="北京纪实科教" tvg-name="北京纪实科教" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/%E5%8C%97%E4%BA%AC%E7%BA%AA%E5%AE%9E%E7%A7%91%E6%95%99.png" group-title="纪实探索",北京纪实科教 (高清)
 http://cdnrrs.gz.chinamobile.com/PLTV/88888888/224/3221226105/1/index.m3u8?fmt=ts2hls
 
 #EXTGROUP:购物生活
 #EXTINF:-1 tvg-id="家有购物" tvg-name="家有购物" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/%E5%AE%B6%E6%9C%89%E8%B4%AD%E7%89%A9.png" group-title="购物生活",家有购物 (高清)
 http://cdnrrs.gz.chinamobile.com/PLTV/88888888/224/3221226068/1/index.m3u8?fmt=ts2hls
+#EXTINF:-1 tvg-id="优购物" tvg-name="优购物" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/%E4%BC%98%E8%B4%AD%E7%89%A9.png" group-title="购物生活",优购物
+http://cdnrrs.gz.chinamobile.com/PLTV/88888888/224/3221226368/1/index.m3u8?fmt=ts2hls
 #EXTINF:-1 tvg-id="睛彩广场舞" tvg-name="睛彩广场舞" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/%E7%9D%9B%E5%BD%A9%E5%B9%BF%E5%9C%BA%E8%88%9E.png" group-title="购物生活",睛彩广场舞 (高清)
 http://cdnrrs.gz.chinamobile.com/PLTV/88888888/224/3221226342/1/index.m3u8?fmt=ts2hls
 #EXTINF:-1 tvg-id="1712" tvg-name="财富天下" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/%E8%B4%A2%E5%AF%8C%E5%A4%A9%E4%B8%8B.png" group-title="购物生活",财富天下 (高清)
 http://cdnrrs.gz.chinamobile.com/PLTV/88888888/224/3221226145/1/index.m3u8?fmt=ts2hls
+#EXTINF:-1 tvg-id="中视购物" tvg-name="中视购物" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/%E4%B8%AD%E8%A7%86%E8%B4%AD%E7%89%A9.png" group-title="购物生活",中视购物
+http://cdnzxrrs.gz.chinamobile.com:6060/PLTV/88888888/224/3221226335/485595959.smil/index.m3u8?fmt=ts2hls&rrsip=cdnzxrrs.gz.chinamobile.com:6060&zoneoffset=480&servicetype=1&icpid=115&limitflux=-1&limitdur=-1&tenantId=8601&GuardEncType=2
 
 #EXTGROUP:4K超高清
 #EXTINF:-1 tvg-id="106" tvg-name="CCTV-4K (2160p25)" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/CCTV4K.png" group-title="4K超高清",CCTV-4K (2160p25)
@@ -347,5 +385,7 @@ http://cdnrrs.gz.chinamobile.com/PLTV/88888888/224/3221226183/1/index.m3u8?fmt=t
 http://cdnrrs.gz.chinamobile.com/PLTV/88888888/224/3221226258/1/index.m3u8?fmt=ts2hls
 
 #EXTGROUP:其他综合
+#EXTINF:-1 tvg-id="农林卫视" tvg-name="农林卫视" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/%E5%86%9C%E6%9E%97%E5%8D%AB%E8%A7%86.png" group-title="其他综合",农林卫视
+http://cdnrrs.gz.chinamobile.com/PLTV/88888888/224/3221225696/1/index.m3u8?fmt=ts2hls
 #EXTINF:-1 tvg-id="1684" tvg-name="快乐垂钓" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/%E5%BF%AB%E4%B9%90%E5%9E%82%E9%92%93.png" group-title="其他综合",快乐垂钓 (高清)
 http://cdnrrs.gz.chinamobile.com/PLTV/88888888/224/3221226386/1/index.m3u8?fmt=ts2hls
