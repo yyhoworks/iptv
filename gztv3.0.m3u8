@@ -283,6 +283,8 @@ http://cdnrrs.gz.chinamobile.com/PLTV/88888888/224/3221226359/1/index.m3u8?fmt=t
 http://cdnrrs.gz.chinamobile.com/PLTV/88888888/224/3221226345/1/index.m3u8?fmt=ts2hls
 #EXTINF:-1 tvg-id="重庆卫视4K" tvg-name="重庆卫视4K (2160p50)" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/%E9%87%8D%E5%BA%86%E5%8D%AB%E8%A7%86.png" group-title="4K超高清",重庆卫视4K (2160p50)
 http://cdnrrs.gz.chinamobile.com/PLTV/88888888/224/3221226369/1/index.m3u8?fmt=ts2hls
+#EXTINF:-1 tvg-id="重庆卫视4K" tvg-name="重庆卫视4K (2160p50 备用)" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/%E9%87%8D%E5%BA%86%E5%8D%AB%E8%A7%86.png" group-title="4K超高清",重庆卫视4K (2160p50 备用)
+http://cdnrrs.gz.chinamobile.com/PLTV/88888888/224/3221226314/1/index.m3u8?fmt=ts2hls
 #EXTINF:-1 tvg-id="东方卫视4K" tvg-name="东方卫视4K (2160p25)" tvg-logo="https://raw.githubusercontent.com/taksssss/tv/main/icon/%E4%B8%9C%E6%96%B9%E5%8D%AB%E8%A7%864K.png" group-title="4K超高清",东方卫视4K (2160p25)
 http://cdnrrs.gz.chinamobile.com/PLTV/88888888/224/3221226374/1/index.m3u8?fmt=ts2hls
 #EXTINF:-1 tvg-id="东方卫视4K" tvg-name="东方卫视4K (2160p50)" tvg-logo="https://raw.githubusercontent.com/taksssss/tv/main/icon/%E4%B8%9C%E6%96%B9%E5%8D%AB%E8%A7%864K.png" group-title="4K超高清",东方卫视4K (2160p50)
@@ -329,8 +331,6 @@ http://cdnrrs.gz.chinamobile.com/PLTV/88888888/224/3221226311/1/index.m3u8?fmt=t
 http://cdnrrs.gz.chinamobile.com/PLTV/88888888/224/3221226331/1/index.m3u8?fmt=ts2hls
 #EXTINF:-1 tvg-id="浙江卫视4K" tvg-name="浙江卫视4K (2160p50)" tvg-logo="https://raw.githubusercontent.com/taksssss/tv/main/icon/%E6%B5%99%E6%B1%9F%E5%8D%AB%E8%A7%864K.png" group-title="4K超高清",浙江卫视4K (2160p50)
 http://cdnrrs.gz.chinamobile.com/PLTV/88888888/224/3221226340/1/index.m3u8?fmt=ts2hls
-#EXTINF:-1 tvg-id="咪视界4K" tvg-name="咪视界 4K (2160p25)" tvg-logo="https://raw.githubusercontent.com/CCSH/IPTV/main/logo/%E5%92%AA%E8%A7%86%E7%95%8C.png" group-title="4K超高清",咪视界 4K (2160p25)
-http://cdnrrs.gz.chinamobile.com/PLTV/88888888/224/3221226314/1/index.m3u8?fmt=ts2hls
 
 #EXTGROUP:咪咕专区
 #EXTINF:-1 tvg-id="咪咕2" tvg-name="咪咕2" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/%E5%92%AA%E5%92%95%E8%A7%86%E9%A2%91.png" group-title="咪咕专区",咪咕2 (高清)
